@@ -8,7 +8,8 @@ from tinycss2 import parse_declaration_list, parse_stylesheet, serialize
 
 
 ROOT = Path(__file__).resolve().parents[1]
-THEME = (ROOT / "theme.css").read_text(encoding="utf-8")
+SOURCE_ROOT = ROOT / "next-release"
+THEME = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
 HOST = """
 .is-phone { --toolbar-option-width: 40px; }
 .is-tablet { --toolbar-option-width: 50px; }
@@ -131,7 +132,7 @@ class ThemeTests(unittest.TestCase):
             self.assertEqual(palette["--text-accent"], palette["--interactive-accent"])
 
     def test_source_version_matches_manifest(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertRegex(manifest["version"], r"^\d+\.\d+\.\d+$")
         self.assertIn(f"{manifest['name']} {manifest['version']}.", THEME.splitlines()[0])
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
