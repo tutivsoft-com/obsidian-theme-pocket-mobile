@@ -5,10 +5,58 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "06e3f8c302c6754a739d461d726259deadf1a86be5cb9366c8b5b67924fd49b0",
+    "manifest.json": "230a75bdc2dda34498f080b0fb6b408e882f4c2859e1983d690acca837a8b9f2",
     "theme.css": "7a86f48acb83ab5f2520528f088ed7d02378040d60515d2dc46dbd3622c5dd5c"
   },
   "checked_at": "2026-12-04T17:26:37.466507+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "pocket-mobile",
+    "sha": "87c63880af7fa497856bc784618fc911ff34367e",
+    "ref": "87c63880af7fa497856bc784618fc911ff34367e",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:37:12.070Z",
+    "findings": []
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-pocket-mobile/releases/tag/3.6.2",
+  "public_tag": "3.6.2",
+  "public_candidate_commit": "87c63880af7fa497856bc784618fc911ff34367e",
+  "github_published_at": "2026-12-04T17:40:46Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "230a75bdc2dda34498f080b0fb6b408e882f4c2859e1983d690acca837a8b9f2",
+    "theme.css": "7a86f48acb83ab5f2520528f088ed7d02378040d60515d2dc46dbd3622c5dd5c"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:41:00.478083+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/pocket-mobile",
+    "version": "3.6.2",
+    "observed_at": "2026-12-04T17:54:38.816Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:26.650Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "pocket-mobile",
+    "version": "3.6.2",
+    "sha": "87c63880af7fa497856bc784618fc911ff34367e",
+    "status": "Completed",
+    "currentVersion": "3.6.2",
+    "observedAt": "2026-12-04T17:49:48.608Z",
+    "findings": []
+  },
+  "finding_dispositions": {},
+  "community_url": "https://community.obsidian.md/account/themes/pocket-mobile",
+  "community_publication_confirmed": true
 }
