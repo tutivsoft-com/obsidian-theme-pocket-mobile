@@ -14,7 +14,7 @@ On mobile, the theme keeps lists and callouts compact, wraps long file and folde
 
 ## Install manually
 
-1. Download `manifest.json` and `theme.css` from [release 3.6.0](https://github.com/tutivsoft-com/obsidian-theme-pocket-mobile/releases/tag/3.6.0).
+1. Download `manifest.json` and `theme.css` from [the latest published release](https://github.com/tutivsoft-com/obsidian-theme-pocket-mobile/releases/latest).
 2. Put both files in `.obsidian/themes/Pocket Mobile/` in your vault.
 3. Open **Settings > Appearance** and select **Pocket Mobile**. Choose a supported base colour scheme.
 

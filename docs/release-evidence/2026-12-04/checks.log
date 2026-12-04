@@ -1,0 +1,12 @@
+test_both_modes_define_distinct_foreground_and_background (test_theme.ThemeTests.test_both_modes_define_distinct_foreground_and_background) ... ok
+test_long_mobile_file_and_folder_names_can_wrap (test_theme.ThemeTests.test_long_mobile_file_and_folder_names_can_wrap) ... ok
+test_mobile_collapsible_callout_title_has_a_touch_target (test_theme.ThemeTests.test_mobile_collapsible_callout_title_has_a_touch_target) ... ok
+test_mobile_editor_keeps_padding_inside_focus_outline (test_theme.ThemeTests.test_mobile_editor_keeps_padding_inside_focus_outline) ... ok
+test_phone_toolbar_and_view_header_keep_touch_targets (test_theme.ThemeTests.test_phone_toolbar_and_view_header_keep_touch_targets) ... ok
+test_reading_tables_and_code_scroll_locally_on_mobile (test_theme.ThemeTests.test_reading_tables_and_code_scroll_locally_on_mobile) ... ok
+test_source_version_matches_manifest (test_theme.ThemeTests.test_source_version_matches_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK

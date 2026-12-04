@@ -1,0 +1,14 @@
+{
+  "name": "Pocket Mobile",
+  "version": "3.6.2",
+  "repository": "tutivsoft-com/obsidian-theme-pocket-mobile",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "06e3f8c302c6754a739d461d726259deadf1a86be5cb9366c8b5b67924fd49b0",
+    "theme.css": "7a86f48acb83ab5f2520528f088ed7d02378040d60515d2dc46dbd3622c5dd5c"
+  },
+  "checked_at": "2026-12-04T17:26:37.466507+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
