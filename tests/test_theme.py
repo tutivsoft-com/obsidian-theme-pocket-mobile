@@ -131,6 +131,24 @@ class ThemeTests(unittest.TestCase):
             self.assertNotEqual(palette["--background-primary"], palette["--text-normal"])
             self.assertEqual(palette["--text-accent"], palette["--interactive-accent"])
 
+    def test_icons_are_visible_on_both_workspace_backgrounds(self):
+        def luminance(color):
+            channels = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            linear = [
+                c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+                for c in channels
+            ]
+            return sum(c * w for c, w in zip(linear, (0.2126, 0.7152, 0.0722)))
+
+        for mode in ("theme-light", "theme-dark"):
+            palette = self.computed(f"{mode} is-mobile is-phone", "view-action")
+            for background in ("--background-primary", "--background-secondary"):
+                with self.subTest(mode=mode, background=background):
+                    dark, light = sorted(
+                        luminance(palette[key]) for key in ("--icon-color", background)
+                    )
+                    self.assertGreaterEqual((light + 0.05) / (dark + 0.05), 3)
+
     def test_source_version_matches_manifest(self):
         manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertRegex(manifest["version"], r"^\d+\.\d+\.\d+$")
